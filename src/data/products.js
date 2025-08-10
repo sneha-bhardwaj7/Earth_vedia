@@ -1,0 +1,282 @@
+import chips1 from "../assets/chips1.png"
+import chips2 from "../assets/chips2.png"
+import chips3 from "../assets/chips3.png"
+import pickles1 from "../assets/pickles1.png"
+import pickles2 from "../assets/pickles2.png"
+import pickles3 from "../assets/pickles3.png"
+import pickles5 from "../assets/pickles5.png"
+import pickles4 from "../assets/pickles4.png"
+import picks1 from "../assets/picks1.png"
+import picks2 from "../assets/picks2.png"
+import picks3 from "../assets/picks3.png"
+
+import amlapickle from "../assets/amlapickle.jpeg"
+import lemonpickle from "../assets/lemonpickle.jpeg"
+import mixedpickle from "../assets/mixedpicklebig.jpeg"
+import mangopickle from "../assets/mangopickle.jpeg"
+
+export const products = {
+  bananaChips: [
+    {
+      id: "bc1",
+      name: "Classic Banana Chips",
+      description: "Crispy and delicious traditional banana chips",
+      price: 299,
+      originalPrice: 399,
+      image: chips1,
+      category: "banana-chips",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "bc2",
+      name: "Spicy Banana Chips",
+      description: "Hot and spicy banana chips with chili powder",
+      price: 249,
+      originalPrice: 349,
+      image: chips2,
+      category: "banana-chips",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "bc3",
+      name: "Sweet Banana Chips",
+      description: "Naturally sweet and crunchy banana chips",
+      price: 199,
+      originalPrice: 299,
+      image: chips3,
+      category: "banana-chips",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "bc4",
+      name: "Salted Banana Chips",
+      description: "Perfect balance of salt and crunch",
+      price: 329,
+      originalPrice: 429,
+      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=200&h=200&fit=crop",
+      category: "banana-chips",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "bc5",
+      name: "Coconut Banana Chips",
+      description: "Banana chips cooked in coconut oil",
+      price: 279,
+      originalPrice: 379,
+      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=200&h=200&fit=crop",
+      category: "banana-chips",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "bc6",
+      name: "Premium Banana Chips",
+      description: "Premium quality banana chips",
+      price: 349,
+      originalPrice: 449,
+      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=200&h=200&fit=crop",
+      category: "banana-chips",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "bc7",
+      name: "Salted Banana Chips",
+      description: "Perfect balance of salt and crunch",
+      price: 329,
+      originalPrice: 429,
+      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=200&h=200&fit=crop",
+      category: "banana-chips",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "bc8",
+      name: "Coconut Banana Chips",
+      description: "Banana chips cooked in coconut oil",
+      price: 279,
+      originalPrice: 379,
+      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=200&h=200&fit=crop",
+      category: "banana-chips",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "bc9",
+      name: "Premium Banana Chips",
+      description: "Premium quality banana chips",
+      price: 349,
+      originalPrice: 449,
+      image: "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=200&h=200&fit=crop",
+      category: "banana-chips",
+      // rating removed - will be fetched from feedback collection
+    },
+  ],
+  pickles: [
+    {
+      id: "p1",
+      name: "Mango Pickle",
+      description: "Traditional spicy mango pickle",
+      price: 199,
+      originalPrice: 299,
+      image: pickles1,
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "p2",
+      name: "Lemon Pickle",
+      description: "Tangy and spicy lemon pickle",
+      price: 249,
+      originalPrice: 349,
+      image: pickles2,
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "p3",
+      name: "Mixed Vegetable Pickle",
+      description: "Assorted vegetables in spicy pickle",
+      price: 299,
+      originalPrice: 399,
+      image: pickles3,
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "p4",
+      name: "Garlic Pickle",
+      description: "Spicy garlic pickle with herbs",
+      price: 179,
+      originalPrice: 279,
+      image: pickles4,
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "p5",
+      name: "Chili Pickle",
+      description: "Extra spicy green chili pickle",
+      price: 329,
+      originalPrice: 429,
+      image: pickles5,
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "p6",
+      name: "Ginger Pickle",
+      description: "Fresh ginger pickle with spices",
+      price: 219,
+      originalPrice: 319,
+      image: "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?w=200&h=200&fit=crop",
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "p7",
+      name: "Garlic Pickle",
+      description: "Spicy garlic pickle with herbs",
+      price: 179,
+      originalPrice: 279,
+      image: "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?w=200&h=200&fit=crop",
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "p8",
+      name: "Chili Pickle",
+      description: "Extra spicy green chili pickle",
+      price: 329,
+      originalPrice: 429,
+      image: "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?w=200&h=200&fit=crop",
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "p9",
+      name: "Ginger Pickle",
+      description: "Fresh ginger pickle with spices",
+      price: 219,
+      originalPrice: 319,
+      image: "https://images.unsplash.com/photo-1599599810769-bcde5a160d32?w=200&h=200&fit=crop",
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+  ],
+  picks: [
+    {
+      id: "pk1",
+      name: "Mango Pickle",
+      description: "Traditional spicy mango pickle",
+      price: 199,
+      originalPrice: 299,
+      image: mangopickle,
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "pk2",
+      name: "Lemon Pickle",
+      description: "Tangy and spicy lemon pickle",
+      price: 249,
+      originalPrice: 349,
+      image: lemonpickle,
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+    {
+      id: "pk3",
+      name: "Mixed Vegetable Pickle",
+      description: "Assorted vegetables in spicy pickle",
+      price: 299,
+      originalPrice: 399,
+      image: mixedpickle,
+      category: "pickles",
+      // rating removed - will be fetched from feedback collection
+    },
+  ],
+  Testimonial: [
+    {
+      id: 1,
+      name: "Banana Chips",
+      image: "../assets/chips3.png",
+    },
+    {
+      id: 2,
+      name: "Pickles",
+      image: "../assets/chips3.png",
+    },
+    {
+      id: 3,
+      name: "Spicy Mixture",
+      image: "../assets/chips3.png",
+    },
+    {
+      id: 4,
+      name: "Laddu",
+      image: "../assets/chips3.png",
+    },
+    {
+      id: 5,
+      name: "Khakhra",
+      image: "../assets/chips3.png",
+    },
+    {
+      id: 6,
+      name: "Murukku",
+      image: "../assets/chips3.png",
+    },
+    {
+      id: 7,
+      name: "Thattai",
+      image: "../assets/chips3.png",
+    },
+    {
+      id: 8,
+      name: "Appalam",
+      image: "../assets/chips3.png",
+    },
+    {
+      id: 9,
+      name: "Chakli",
+      image: "../assets/chips3.png",
+    },
+  ],
+}
